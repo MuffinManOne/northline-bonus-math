@@ -1,0 +1,13 @@
+{
+  "name": "northline-bonus-math",
+  "version": "0.1.0",
+  "description": "Deterministic expected-value engine for casino welcome bonuses (UK, NJ, MI, PA, Ontario), plus a small open sample dataset. The maths behind northlinemath.com.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://www.northlinemath.com/methodology",
+  "repository": { "type": "git", "url": "git+https://github.com/MuffinManOne/northline-bonus-math.git" },
+  "scripts": { "test": "vitest run", "typecheck": "tsc --noEmit" },
+  "dependencies": { "zod": "^4.6.7" },
+  "devDependencies": { "@types/node": "^22.0.0", "typescript": "^5.9.3", "vitest": "^3.2.4" },
+  "engines": { "node": ">=20" }
+}

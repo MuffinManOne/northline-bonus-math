@@ -1,0 +1,66 @@
+[
+  {
+    "id": "uk-10x-bonus-only",
+    "input": {
+      "deposit": 100,
+      "match_rate": 1,
+      "wagering_multiplier": 10,
+      "wagering_base": "bonus",
+      "market": "uk"
+    },
+    "expected": {
+      "effective_turnover": 1000,
+      "cash_play_cost": 4,
+      "bonus_funds_value": 60,
+      "net_ev": 56
+    }
+  },
+  {
+    "id": "uk-10x-deposit-plus-bonus-no-double-count",
+    "input": {
+      "deposit": 100,
+      "match_rate": 1,
+      "wagering_multiplier": 10,
+      "wagering_base": "deposit_plus_bonus",
+      "market": "uk"
+    },
+    "expected": {
+      "effective_turnover": 2000,
+      "cash_play_cost": 0,
+      "bonus_funds_value": 20,
+      "net_ev": 20
+    }
+  },
+  {
+    "id": "uk-35x-is-evaluated-at-the-10x-cap",
+    "input": {
+      "deposit": 100,
+      "match_rate": 1,
+      "wagering_multiplier": 35,
+      "wagering_base": "bonus",
+      "market": "uk"
+    },
+    "expected": {
+      "effective_turnover": 1000,
+      "cash_play_cost": 4,
+      "bonus_funds_value": 60,
+      "net_ev": 56
+    }
+  },
+  {
+    "id": "uk-5x-bonus-only",
+    "input": {
+      "deposit": 100,
+      "match_rate": 1,
+      "wagering_multiplier": 5,
+      "wagering_base": "bonus",
+      "market": "uk"
+    },
+    "expected": {
+      "effective_turnover": 500,
+      "cash_play_cost": 4,
+      "bonus_funds_value": 80,
+      "net_ev": 76
+    }
+  }
+]

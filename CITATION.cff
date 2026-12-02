@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this engine or data, please cite it as below."
+title: "Northline bonus math: deterministic expected-value engine for casino welcome bonuses"
+authors:
+  - name: "Premium Administration OÜ (Northline)"
+    website: "https://www.northlinemath.com"
+license: MIT
+repository-code: "https://github.com/MuffinManOne/northline-bonus-math"
+url: "https://www.northlinemath.com/methodology"
