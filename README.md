@@ -63,6 +63,10 @@ console.log(result.net_ev, result.explanation) // 56
 
 The collection of terms from operator pages, any credentials, hosting configuration and the database are not part of this repository. This repo is the maths and a reproducible sample, so the numbers can be audited.
 
+## Remote MCP server
+
+The hosted, read-only MCP server that uses this engine is at [mcp.northlinemath.com/mcp](https://mcp.northlinemath.com/mcp) (Streamable HTTP, no auth). Official registry name: `com.northlinemath/bonus-ev`. Setup and tools: [northlinemath.com/developers](https://www.northlinemath.com/developers). The server implementation and operator-terms collection are not in this repository.
+
 ## Corrections
 
 If you find a formula error or a wrong sample row, open an issue, or use the form on <https://www.northlinemath.com/about#contact>. Confirmed errors are fixed here and on the site, and the change is logged in the site's terms-changes feed.
